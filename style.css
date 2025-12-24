@@ -11,7 +11,7 @@ body{
     justify-content: center;
     align-items: center;
     background:linear-gradient(45deg,
-    #0a0a0a);
+    #FFF);
 }
 .calculater{
     border: 1px solid #717377;
@@ -34,7 +34,7 @@ input{
     ;
 }
 input::placeholder{
-    color: rgba(0, 0, 0, 0.92);
+    color: rgba(9, 171, 25, 0.92);
 }
 
 button{
